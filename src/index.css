@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #030a06 !important;
+  color: #e2f5e8;
+}
+
+.bg-white, .bg-gray-50 {
+  background-color: #060f09 !important;
+}
+
+.bg-gray-100 {
+  background-color: #080f0a !important;
+}
+
+.border-gray-200, .border-gray-100 {
+  border-color: #0d2b14 !important;
+}
+
+.text-gray-900 {
+  color: #e2f5e8 !important;
+}
+
+.text-gray-500, .text-gray-400 {
+  color: #4a7a5a !important;
+}
+
+.text-blue-600 {
+  color: #00ff6a !important;
+}
+
+.bg-blue-600 {
+  background-color: #00c853 !important;
+}
+
+.hover\:bg-blue-700:hover {
+  background-color: #00a844 !important;
+}
+
+.bg-blue-100 {
+  background-color: #0a2a14 !important;
+}
+
+.focus\:border-blue-400:focus {
+  border-color: #00ff6a !important;
+}
+
+input, select, textarea {
+  background-color: #080f0a !important;
+  color: #e2f5e8 !important;
+  border-color: #0d2b14 !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #2a5a3a !important;
+}
+
+.bg-red-50 {
+  background-color: #1a0a08 !important;
+}
+
+.border-red-200 {
+  border-color: #5a1a14 !important;
+}
+
+.text-red-600 {
+  color: #ff4444 !important;
+}
+
+.bg-green-50 {
+  background-color: #0a1a0e !important;
+}
+
+.border-green-200 {
+  border-color: #0d3a1a !important;
+}
+
+.text-green-600 {
+  color: #00ff6a !important;
+}
+
+.text-green-500 {
+  color: #00ff6a !important;
+}
+
+.text-red-400 {
+  color: #ff6b6b !important;
+}
+
+.bg-gray-50.rounded-xl, .bg-gray-50 {
+  background-color: #060f09 !important;
+}
+
+option {
+  background-color: #060f09;
+  color: #e2f5e8;
+}
